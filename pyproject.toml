@@ -1,0 +1,21 @@
+[project]
+name = "rgb-histogram-skill"
+version = "0.1.0"
+description = "RGB histogram dataset analysis skill with visualization support."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow",
+    "matplotlib",
+]
+
+[project.urls]
+"Homepage" = "https://example.com"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["rgb_histogram_skill"]
